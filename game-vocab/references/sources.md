@@ -1,6 +1,6 @@
 # Sources and scope
 
-The vocabulary headings come from the attached draft, which captured the original term list and added related terms. The posts are the source of the term inventory. The technical references below support particular definitions, metrics, or project checks. [Original game-development vocabulary list](https://x.com/i/status/2129076297951322265), [Earlier vocabulary post](https://x.com/i/status/2128224903812006072)
+This adaptation preserves the game-development vocabulary from the source list and adds related terms. The cited posts are the source of the vocabulary. The technical references below support selected definitions, measurements, and implementation details. [Original game-development vocabulary list](https://x.com/i/status/2129076297951322265), [Earlier vocabulary post](https://x.com/i/status/2128224903812006072)
 
 ## Specifications and industry guidance
 

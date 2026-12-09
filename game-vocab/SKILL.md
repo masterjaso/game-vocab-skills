@@ -8,7 +8,7 @@ description: Use to explain game-development terms or turn vague game feedback i
 Use the player's symptom or the team's question to find the relevant terms. For a definition request, give the term, its meaning, and the distinction that matters. For a brief or implementation request, use the workflow below.
 
 1. Identify the player-visible behavior and the system involved. For a diagnosis, distinguish observations from hypotheses and name the first check that could rule a cause in or out.
-2. Open the matching reference and read the relevant entries, which are headed by term. Use the table for symptom-based routing and search reference headings for named terms. Read additional references when the evidence implicates another system. For duplicate loot after reconnect, trace pending UI, network replay, and durable inventory separately.
+2. Open the matching reference and read the relevant entries, grouped by subtopic. Use the table for symptom-based routing and search reference headings for named terms. Read additional references when the evidence implicates another system. For duplicate loot after reconnect, trace pending UI, network replay, and durable inventory separately.
 3. Turn the relevant terms into a brief that states the behavior, scope, constraints, tuning knobs with units, and observable acceptance checks. Use targets from the project, baseline measurements, or applicable platform guidance. Label proposed values as starting points and state how to tune them.
 4. For engine-specific choices, confirm the project's engine version, renderer, and target platform before naming APIs or enabling features. Use [Godot 4 notes](references/godot-4.md) for Godot work. Check installed features and versioned documentation for the selected implementation.
 
@@ -33,6 +33,12 @@ Use the player's symptom or the team's question to find the relevant terms. For 
 | Foliage, wind, scattering, biomes, erosion and terrain transitions | [Nature](references/nature.md) |
 | Spatial sound, obstruction, mix, loudness, voice limits and adaptive music | [Audio](references/audio.md) |
 | Playtest design, telemetry, feature flags, regression captures, crashes and save migration | [Production and quality](references/production-quality.md) |
+
+## Use the entry
+
+- **Explain:** Give the definition and the nearest useful distinction. A request to define a term does not authorize tests or edits.
+- **Diagnose:** Adapt **Say this to an AI** into a request to inspect a concrete symptom. Use **Check** to separate causes or test an observable result; report what you could not verify.
+- **Plan or implement:** Adapt the example to the actual project and preserve the requested scope. Use **Tune / apply** for tradeoffs and values, and **Check** for evidence. Do not silently treat example limits or suggested experiments as project requirements or authorization.
 
 ## Distinguish similar symptoms
 

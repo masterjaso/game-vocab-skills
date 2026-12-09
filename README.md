@@ -6,7 +6,13 @@ The skill uses the Agent Skills `SKILL.md` format and relative Markdown referenc
 
 ## Use
 
-Load `game-vocab` when a game development request would benefit from shared vocabulary or a more actionable brief. Follow its routing table to open the relevant topic references, then use their definitions and tradeoffs to specify constraints, tuning values, and acceptance checks.
+Load `game-vocab` when a game development request would benefit from shared vocabulary or a more actionable brief. Start with the [routing table](game-vocab/SKILL.md#find-the-relevant-terms), then browse the matching reference by subtopic. Each entry contains a plain-language definition, a copy-ready **Say this to an AI** example, and an observable **Check**. Look for **Tune / apply** and **Distinguish** where they help you make a decision.
+
+- **Understand a term:** “What’s the difference between coyote time and jump buffering?”
+- **Diagnose a symptom:** “My character snaps back after crossing a bridge online. What evidence would tell me whether it's a server correction or a camera issue?”
+- **Write a brief:** “The game hitches when I enter town for the first time. Give me a repeatable test that separates asset streaming from shader compilation.”
+
+Start with the prompt examples, then substitute your engine, target, and actual player behavior. Numerical examples are starting points, not universal requirements.
 
 ## Install
 
